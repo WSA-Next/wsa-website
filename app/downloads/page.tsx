@@ -18,7 +18,7 @@ export default function DownloadsPage() {
       <section className="py-10 md:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 animate-fade-in text-center">
-            <h1 className="text-2xl md:text-3xl font-bold text-text-primary">Download WSA Installer</h1>
+            <h1 className="text-2xl md:text-3xl font-bold text-text-primary">Download WSA Next</h1>
             <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">Choose your preferred download method</p>
           </div>
 
@@ -35,7 +35,7 @@ export default function DownloadsPage() {
               <div className="p-6">
                 <div className="flex items-center gap-2 mb-4">
                   <Download className="w-6 h-6 text-accent-primary" />
-                  <h3 className="text-lg font-semibold text-text-primary">WSA Installer Setup</h3>
+                  <h3 className="text-lg font-semibold text-text-primary">WSA Next Setup</h3>
                 </div>
                 <div className="space-y-3">
                   <a
@@ -118,7 +118,7 @@ export default function DownloadsPage() {
           {MONETIZATION?.buyMeACoffee?.enabled && (
             <div className="mt-12">
               <div className="flex flex-col items-center gap-3">
-                <p className="text-sm text-text-muted">WSA Installer is free and open source. If you find it useful, consider supporting its development.</p>
+                <p className="text-sm text-text-muted">WSA Next is free and open source. If you find it useful, consider supporting its development.</p>
                 <a
                   href={SITE.buymeacoffeeUrl}
                   target="_blank"
@@ -165,7 +165,7 @@ export default function DownloadsPage() {
               <div className="relative aspect-video rounded-xl overflow-hidden border border-border-primary shadow-2xl">
                 <VideoAdPlayer
                   videoUrl={pip.videoUrl}
-                  title="WSA Installer Demo"
+                  title="WSA Next Demo"
                   className="absolute inset-0"
                 />
               </div>
