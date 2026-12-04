@@ -1060,7 +1060,7 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
-    slug: "building-wsa-installer",
+    slug: "building-wsa-next",
     title: "Building WSA Next: Python, Rust & Flet",
     date: "2026-04-10",
     excerpt:
@@ -1114,7 +1114,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   /* ============================ G. NEW FEATURES ============================ */
   {
-    slug: "wsa-installer-v1-2-new-features",
+    slug: "wsa-next-v1-2-new-features",
     title: "WSA Next v1.2: WSA Pacman, APK Handler & Virtualization Bypass",
     date: "2026-08-19",
     excerpt:
@@ -1127,7 +1127,7 @@ export const BLOG_POSTS: BlogPost[] = [
       part: 1,
       total: 6,
       posts: [
-        { slug: "wsa-installer-v1-2-new-features", title: "v1.2 Overview (You are here)" },
+        { slug: "wsa-next-v1-2-new-features", title: "v1.2 Overview (You are here)" },
         { slug: "wsa-pacman-double-click-apk-install", title: "WSA Pacman: Double-Click APK Install" },
         { slug: "apk-file-handler-explorer-integration", title: "APK File Handler: Explorer Integration" },
         { slug: "three-phase-system-check-explained", title: "3-Phase System Check Explained" },
@@ -1243,7 +1243,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "code",
         lang: "python",
-        code: "# Detection logic in app.py\nif sys.getwindowsversion().major >= 10:\n    if sys.getwindowsversion().build >= 22000:\n        # Windows 11 — use standard builds\n        source = \"WSA-Next/wsa-installer\"\n    else:\n        # Windows 10 — use WSAPatch builds\n        source = \"WSA-Next/wsa-installer-win10\"",
+        code: "# Detection logic in app.py\nif sys.getwindowsversion().major >= 10:\n    if sys.getwindowsversion().build >= 22000:\n        # Windows 11 — use standard builds\n        source = \"WSA-Next/wsa-next\"\n    else:\n        # Windows 10 — use WSAPatch builds\n        source = \"WSA-Next/wsa-next\"",
       },
 
       h2("Updated Installation Flow"),
@@ -2228,7 +2228,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "code",
         lang: "text",
-        code: "Source: WSA-Next/wsa-installer\nBuild: 2407.40000.4.0\nArchitecture: x64\nGApps: MindTheGapps 13.0",
+        code: "Source: WSA-Next/wsa-next\nBuild: 2407.40000.4.0\nArchitecture: x64\nGApps: MindTheGapps 13.0",
       },
 
       h2("Windows 10 Path"),
