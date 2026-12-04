@@ -21,7 +21,7 @@ export default function AboutPage() {
 
           <div className="max-w-3xl mx-auto rounded-xl border border-border-primary bg-gradient-to-br from-bg-secondary to-bg-tertiary backdrop-blur-sm p-8 mb-16">
             <p className="text-text-secondary leading-relaxed">
-              {SITE.name} is a professional open-source tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10 and Windows 11.
+              {SITE.name} is a professional source-available tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10 and Windows 11.
             </p>
             <p className="mt-4 text-text-secondary leading-relaxed">
               Built with <strong className="text-text-primary">Python</strong> and <strong className="text-text-primary">Rust</strong>, {SITE.name} delivers a polished native experience with a Flet-based GUI. The installer handles system checks, downloads, extraction, patching, and configuration — all in one click.
@@ -73,10 +73,10 @@ export default function AboutPage() {
       </div>
 
       <div className="max-w-3xl mx-auto mb-16">
-        <h2 className="text-2xl font-bold text-center mb-8">Open Source License</h2>
+        <h2 className="text-2xl font-bold text-center mb-8">License</h2>
             <div className="rounded-xl border border-border-primary bg-gradient-to-br from-bg-secondary to-bg-tertiary backdrop-blur-sm p-8 text-center">
-              <p className="text-text-secondary">{SITE.name} is licensed under the <strong className="text-text-primary">MIT License</strong>.</p>
-              <p className="mt-2 text-sm text-text-muted">Free to use, modify, and distribute.</p>
+              <p className="text-text-secondary">{SITE.name} uses a custom source-available / community-extension license. It is not an OSI-approved open-source license.</p>
+              <p className="mt-2 text-sm text-text-muted">Review the permissions and restrictions in the official LICENSE.md before using or redistributing modified builds.</p>
             </div>
           </div>
 
