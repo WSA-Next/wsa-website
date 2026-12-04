@@ -5,7 +5,7 @@ import buildTimeConfig from "@/config.json";
 
 export type Config = typeof buildTimeConfig;
 
-const CONFIG_URL = "https://raw.githubusercontent.com/WSA-Installer/wsa-website/master/config.json";
+const CONFIG_URL = "https://raw.githubusercontent.com/WSA-Next/wsa-website/master/config.json";
 const POLL_INTERVAL = 60_000;
 
 const ConfigContext = createContext<Config>(buildTimeConfig);
