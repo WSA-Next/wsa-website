@@ -118,7 +118,7 @@ export default function DownloadsPage() {
           {MONETIZATION?.buyMeACoffee?.enabled && (
             <div className="mt-12">
               <div className="flex flex-col items-center gap-3">
-                <p className="text-sm text-text-muted">WSA Next is free and open source. If you find it useful, consider supporting its development.</p>
+                <p className="text-sm text-text-muted">WSA Next is available under its source-available license. Review the license terms before use or redistribution.</p>
                 <a
                   href={SITE.buymeacoffeeUrl}
                   target="_blank"
