@@ -164,7 +164,7 @@ export default function FeaturesPage() {
               <div className="rounded-xl border border-border-primary bg-gradient-to-br from-bg-secondary to-bg-tertiary backdrop-blur-sm transition-all duration-300 hover:border-accent-primary/30 hover:shadow-glow-subtle h-full">
                 <div className="p-6">
                   <h3 className="text-lg font-semibold text-text-primary group-hover:text-accent-primary transition-colors mb-2">Download</h3>
-                  <p className="text-sm text-text-secondary">Get WSA Next for free. Open source under MIT License.</p>
+                  <p className="text-sm text-text-secondary">Explore WSA Next under its source-available license. Review the terms before use or redistribution.</p>
                 </div>
               </div>
             </Link>
