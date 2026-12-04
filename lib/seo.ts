@@ -51,8 +51,8 @@ export const softwareSchema = {
     price: "0",
     priceCurrency: "USD",
   },
-  downloadUrl: "https://github.com/gshellmr-code/ads-json-data/releases/download/bundle-1.0/WSA_Installer_Setup.exe",
-  fileSize: "228 MB",
+  downloadUrl: "https://github.com/WSA-Next/wsa-next/releases/download/WSA-V1.2/WSA_Installer_Setup.exe",
+  fileSize: "279 MB",
   softwareHelp: {
     "@type": "WebPage",
     url: SITE.youtubeUrl,
