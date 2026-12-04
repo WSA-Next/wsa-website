@@ -30,7 +30,7 @@
   "downloads": {
     "installer": {
       "label": "WSA_Installer_Setup.exe",
-      "size": "228 MB",
+      "size": "279 MB",
       "url": "https://github.com/WSA-Next/wsa-next/releases/download/WSA-V1.2/WSA_Installer_Setup.exe"
     },
     "bundle": {
@@ -43,7 +43,7 @@
       "label": "bundle.wsa",
       "size": "1.21 GB",
       "sha256": "9b59ba2b2084b518499afb6b3d0e66148a9fc83f755fc7a54ed7c97457760005",
-      "url": "https://github.com/gshellmr-code/ads-json-data/releases/download/bundle-1.1/bundle.wsa"
+      "url": "https://github.com/gshellmr-code/ads-json-data/releases/download/bundle-1.0/bundle.wsa"
     }
   },
   "navItems": [
@@ -75,7 +75,7 @@
     { "title": "Embedded Python Runtime", "desc": "Self-contained Python 3.14 runtime for Play Store patcher at emb_py/. No external dependencies needed after installation — runs completely offline.", "icon": "Terminal", "gradient": "from-lime-500/20 to-green-500/20" }
   ],
   "howItWorks": [
-    { "step": 1, "title": "Download", "desc": "Download the WSA Next setup file (228 MB) from the official release. Optionally download the bundle.wsa (1.21 GB) for offline installation without internet.", "icon": "Download" },
+    { "step": 1, "title": "Download", "desc": "Download the WSA Next setup file (279 MB) from the official release. Optionally download the bundle.wsa (1.21 GB) for offline installation without internet.", "icon": "Download" },
     { "step": 2, "title": "Run as Administrator", "desc": "Right-click WSA_Installer_Setup.exe and select 'Run as administrator'. Accept the UAC prompt to grant installation privileges for system-level changes.", "icon": "Shield" },
     { "step": 3, "title": "System Check", "desc": "The installer automatically scans your system for virtualization support, Hyper-V, VirtualMachinePlatform, and WSL — and enables any missing features automatically.", "icon": "Search" },
     { "step": 4, "title": "Install WSA", "desc": "Downloads the correct WSA build (2407.40000.4.0), extracts the 7z archive, applies Developer Mode settings, patches WsaClient, and registers the Android subsystem.", "icon": "HardDrive" },
@@ -151,7 +151,7 @@
   "heroStats": [
     { "icon": "Star", "value": "17.9K", "label": "GitHub Stars" },
     { "icon": "Download", "value": "1M+", "label": "Downloads" },
-    { "icon": "Package", "value": "228 MB", "label": "Installer Size" }
+    { "icon": "Package", "value": "279 MB", "label": "Installer Size" }
   ],
   "seo": {
     "titleTemplate": "%s | WSA Next",
