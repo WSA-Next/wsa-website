@@ -157,7 +157,7 @@ export default function NavigationAdOverlay({ visible, onAccept }: NavigationAdO
 
           <div className="px-5 py-2 border-t border-border-primary bg-bg-secondary/30">
             <p className="text-[10px] text-text-muted text-center">
-              This content helps keep WSA Next free and open source.
+              This content helps support WSA Next development.
             </p>
           </div>
         </div>
