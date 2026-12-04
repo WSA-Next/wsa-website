@@ -61,7 +61,7 @@ export default function AboutPage() {
               <div className="relative aspect-video rounded-xl overflow-hidden border border-border-primary shadow-2xl">
                 <VideoAdPlayer
                   videoUrl={pip.videoUrl}
-                  title="WSA Installer Demo"
+                  title="WSA Next Demo"
                   className="absolute inset-0"
                 />
               </div>
