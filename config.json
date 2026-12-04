@@ -1,6 +1,6 @@
 {
   "site": {
-    "name": "WSA Installer",
+    "name": "WSA Next",
     "tagline": "Windows Subsystem for Android — One-Click Install with Google Play Store",
     "shortTagline": "Android Apps on Windows, One Click Away",
     "version": "1.2.0.0",
@@ -18,9 +18,9 @@
       "Background Service",
       "Self-Update System"
     ],
-    "badges": ["Windows 10/11", "Free & Open Source", "One-Click Setup"],
+    "badges": ["Windows 10/11", "Source-Available", "One-Click Setup"],
     "siteUrl": "https://wsa-installer-website.vercel.app",
-    "githubUrl": "https://github.com/WSA-Installer/wsa-website",
+    "githubUrl": "https://github.com/WSA-Next/wsa-website",
     "youtubeUrl": "https://www.youtube.com/@AT_Tech_Zone",
     "buymeacoffeeUrl": "https://buymeacoffee.com/mrcyberdev",
     "wsaBuildsUrl": "https://github.com/MustardChef/WSABuilds",
@@ -31,7 +31,7 @@
     "installer": {
       "label": "WSA_Installer_Setup.exe",
       "size": "228 MB",
-      "url": "https://github.com/WSA-Installer/wsa-installer/releases/download/WSA-V1.2/WSA_Installer_Setup.exe"
+      "url": "https://github.com/WSA-Next/wsa-next/releases/download/WSA-V1.2/WSA_Installer_Setup.exe"
     },
     "bundle": {
       "label": "bundle.wsa (Windows 11)",
@@ -58,7 +58,7 @@
   ],
   "gallery": {
     "title": "Screenshots",
-    "description": "Browse through the WSA Installer interface — from the welcome screen to Play Store patching and file sharing."
+    "description": "Browse through the WSA Next interface — from the welcome screen to Play Store patching and file sharing."
   },
   "features": [
     { "title": "Smart System Scan", "desc": "Detects VT-x, Hyper-V, VirtualMachinePlatform, HypervisorPlatform, and WSL in real-time using 5 different detection methods including CPUID, wmic, systeminfo, PowerShell, and registry.", "icon": "Cpu", "gradient": "from-blue-500/20 to-cyan-500/20" },
@@ -75,7 +75,7 @@
     { "title": "Embedded Python Runtime", "desc": "Self-contained Python 3.14 runtime for Play Store patcher at emb_py/. No external dependencies needed after installation — runs completely offline.", "icon": "Terminal", "gradient": "from-lime-500/20 to-green-500/20" }
   ],
   "howItWorks": [
-    { "step": 1, "title": "Download", "desc": "Download the WSA Installer setup file (228 MB) from the official release. Optionally download the bundle.wsa (1.21 GB) for offline installation without internet.", "icon": "Download" },
+    { "step": 1, "title": "Download", "desc": "Download the WSA Next setup file (228 MB) from the official release. Optionally download the bundle.wsa (1.21 GB) for offline installation without internet.", "icon": "Download" },
     { "step": 2, "title": "Run as Administrator", "desc": "Right-click WSA_Installer_Setup.exe and select 'Run as administrator'. Accept the UAC prompt to grant installation privileges for system-level changes.", "icon": "Shield" },
     { "step": 3, "title": "System Check", "desc": "The installer automatically scans your system for virtualization support, Hyper-V, VirtualMachinePlatform, and WSL — and enables any missing features automatically.", "icon": "Search" },
     { "step": 4, "title": "Install WSA", "desc": "Downloads the correct WSA build (2407.40000.4.0), extracts the 7z archive, applies Developer Mode settings, patches WsaClient, and registers the Android subsystem.", "icon": "HardDrive" },
@@ -90,9 +90,9 @@
     { "title": "Installation Complete", "desc": "Final step creates shortcuts, configures background service, and offers WSA launch option.", "icon": "CheckCircle2", "phase": "Step 4: Complete", "image": "screenshot-complete.png" },
     { "title": "File Sharing", "desc": "WebDAV-based filesystem mounting — browse, edit, and transfer Android files from Windows Explorer as X:/ and R:/ drives.", "icon": "FolderOpen", "phase": "Feature: WebDAV", "image": "screenshot-webdav.png" },
     { "title": "App Interface Preview", "desc": "Real-time installation dashboard showing download speed, progress, time remaining, and parallel chunk tracking.", "icon": "Download", "phase": "Feature: Dashboard", "image": "feature-preview.png" },
-    { "title": "Social Preview", "desc": "Open Graph image shown when sharing the WSA Installer website on social media platforms.", "icon": "Monitor", "phase": "Branding", "image": "og-image.png" },
+    { "title": "Social Preview", "desc": "Open Graph image shown when sharing the WSA Next website on social media platforms.", "icon": "Monitor", "phase": "Branding", "image": "og-image.png" },
     { "title": "QR Download", "desc": "Scan this QR code on your phone to visit the website and download the installer directly.", "icon": "Download", "phase": "Mobile Access", "image": "qr-download.png" },
-    { "title": "App Icon", "desc": "WSA Installer application icon — the brand identity used across the installer and website.", "icon": "Monitor", "phase": "Branding", "image": "logo-192.png" }
+    { "title": "App Icon", "desc": "WSA Next application icon — the brand identity used across the installer and website.", "icon": "Monitor", "phase": "Branding", "image": "logo-192.png" }
   ],
   "systemRequirements": {
     "os": { "label": "OS", "min": "Windows 10 (build 19041+)", "rec": "Windows 11 22H2+" },
@@ -127,21 +127,21 @@
     { "name": "PySide6", "version": "Latest", "role": "Qt6 bindings for Play Store patcher" }
   ],
   "faq": [
-    { "q": "What is WSA Installer?", "a": "WSA Installer is a professional open-source tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10/11. It handles system checks, downloads, extraction, patching, and configuration — all in one click." },
-    { "q": "Is WSA Installer free?", "a": "Yes, WSA Installer is completely free and open-source under the MIT License. You can download, use, and modify it without any restrictions." },
+    { "q": "What is WSA Next?", "a": "WSA Next is a professional open-source tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10/11. It handles system checks, downloads, extraction, patching, and configuration — all in one click." },
+    { "q": "Is WSA Next free?", "a": "Yes, WSA Next is available under the WSA Next source-available / community-extension license. Review LICENSE.md for the permissions and restrictions that apply." },
     { "q": "What are the system requirements?", "a": "Windows 10 (build 19041+) or Windows 11, 8 GB RAM (16 GB recommended), 10 GB free disk space (SSD with 20 GB recommended), Intel VT-x or AMD-V virtualization enabled in BIOS, and Administrator privileges. The installer checks all these automatically." },
-    { "q": "Does it work on Windows 10?", "a": "Yes! WSA Installer fully supports Windows 10 (build 19041+). It includes the WSAPatch fix that binary patches WsaClient.exe for compatibility, fixing the crash that occurs on Windows 10 systems." },
+    { "q": "Does it work on Windows 10?", "a": "Yes! WSA Next fully supports Windows 10 (build 19041+). It includes the WSAPatch fix that binary patches WsaClient.exe for compatibility, fixing the crash that occurs on Windows 10 systems." },
     { "q": "Do I need to download anything separately?", "a": "No. The installer handles everything. It downloads the correct WSA build from GitHub releases automatically. Optionally, you can download bundle.wsa (1.21 GB) for offline or air-gapped installation." },
     { "q": "How does Play Store integration work?", "a": "The installer uses MindTheGapps 13.0 and MagiskOnWSALocal to patch Google Play Services and Play Store onto the WSA installation. ADB authorization is fully automated via pywinauto GUI automation — no manual ADB commands needed." },
     { "q": "Can I install WSA without Play Store?", "a": "Yes. The installer offers two paths: 'Install WSA Basic' for a minimal WSA setup without Google apps, or 'Add Play Store' which patches MindTheGapps 13.0 onto the existing WSA installation." },
     { "q": "Is there a background service?", "a": "Yes, WSABackgroundService is a Windows Service that monitors WSA status, manages the Play Store patcher SDK, auto-mounts file shares, and automatically restarts on failure." },
-    { "q": "How do I update WSA Installer?", "a": "The installer has a built-in self-update system with a 6-step dialog. It checks the server for new versions, downloads in parallel chunks, verifies integrity via PE header and version check, and installs silently." },
+    { "q": "How do I update WSA Next?", "a": "The installer has a built-in self-update system with a 6-step dialog. It checks the server for new versions, downloads in parallel chunks, verifies integrity via PE header and version check, and installs silently." },
     { "q": "Is there a silent install option?", "a": "Yes. Run 'WSA_Installer_Setup.exe /S' for a fully silent automated installation. Perfect for enterprise deployment, MDM solutions, and automation scenarios." },
-    { "q": "WSA apps keep crashing after Windows Update — what do I do?", "a": "Some Windows Updates (like KB5062553) have been known to break WSA GApps builds. WSA Installer helps by providing automated crash recovery, the ability to use NoGApps builds with Aurora Store, and a 4-step WSA repair dialog." },
+    { "q": "WSA apps keep crashing after Windows Update — what do I do?", "a": "Some Windows Updates (like KB5062553) have been known to break WSA GApps builds. WSA Next helps by providing automated crash recovery, the ability to use NoGApps builds with Aurora Store, and a 4-step WSA repair dialog." },
     { "q": "What is the WSA bundle and do I need it?", "a": "The bundle.wsa (1.21 GB) is a pre-packaged archive containing both WSA Basic and WSA+Play Store packages. It's optional — ideal for offline installation, air-gapped systems, or installing on multiple PCs without re-downloading." },
-    { "q": "How does WSA Installer handle security?", "a": "WSA Installer uses a zero-trust architecture with a Rust native security gateway (widget_ui.pyd) that provides signature verification, encrypted config parsing, and anti-tamper protection. Source code is protected via Nuitka compilation." },
-    { "q": "Can I repair a broken WSA installation?", "a": "Yes. WSA Installer includes a dedicated 4-step repair dialog: 1) Detect WSA installation, 2) Stop all WSA processes, 3) Backup user data, 4) Uninstall and reinstall WSA. Accessible from Windows Settings or CLI." },
-    { "q": "How does file sharing between Windows and WSA work?", "a": "WSA Installer includes a WebDAV-based file sharing system. It mounts the WSA filesystem as Windows drive letters (X:/ and R:/) via ADB, allowing you to browse, edit, and transfer files using Windows File Explorer." }
+    { "q": "How does WSA Next handle security?", "a": "WSA Next uses a zero-trust architecture with a Rust native security gateway (widget_ui.pyd) that provides signature verification, encrypted config parsing, and anti-tamper protection. Source code is protected via Nuitka compilation." },
+    { "q": "Can I repair a broken WSA installation?", "a": "Yes. WSA Next includes a dedicated 4-step repair dialog: 1) Detect WSA installation, 2) Stop all WSA processes, 3) Backup user data, 4) Uninstall and reinstall WSA. Accessible from Windows Settings or CLI." },
+    { "q": "How does file sharing between Windows and WSA work?", "a": "WSA Next includes a WebDAV-based file sharing system. It mounts the WSA filesystem as Windows drive letters (X:/ and R:/) via ADB, allowing you to browse, edit, and transfer files using Windows File Explorer." }
   ],
   "releases": [
     { "version": "1.2.0.0", "date": "2026-08-19", "label": "Latest", "notes": ["WSA Pacman — double-click APK/XAPK/APKS/APKM to install", "APK File Handler — Windows Explorer integration with custom icons", "3-Phase System Check — system validation, bundle detection, virtualization bypass", "Virtualization Bypass — auto-fix Hyper-V, KB uninstall, WSL2, Defender, VBS, FsDepends", "Win10/Win11 detection with appropriate GitHub API source", "30-chunk parallel download with resume support", "WSAPatch improvements", "Updated WSA 2407.40000.4.0 support", "Enhanced ADB automation"] },
@@ -154,13 +154,13 @@
     { "icon": "Package", "value": "228 MB", "label": "Installer Size" }
   ],
   "seo": {
-    "titleTemplate": "%s | WSA Installer",
-    "defaultTitle": "WSA Installer — Windows Subsystem for Android One-Click Install with Google Play Store",
+    "titleTemplate": "%s | WSA Next",
+    "defaultTitle": "WSA Next — Windows Subsystem for Android One-Click Install with Google Play Store",
     "defaultDescription": "A professional tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10/11. One-click setup, no technical knowledge required.",
     "twitterHandle": "@AT_Tech_Zone",
     "locale": "en_US",
     "ogImage": "/images/og-image.png",
-    "keywords": ["WSA Installer", "Windows Subsystem for Android", "Android on Windows", "Google Play Store on Windows", "WSA Play Store", "install WSA", "Android apps on Windows 11", "Android apps on Windows 10", "WSA with Google Play", "MindTheGapps", "WSA download", "run Android apps on PC", "WSA setup", "Android subsystem installer", "WSA 2407.40000.4.0", "WSA Pacman", "APK installer Windows", "virtualization bypass WSA", "WSA repair tool", "one-click WSA install"],
+    "keywords": ["WSA Next", "Windows Subsystem for Android", "Android on Windows", "Google Play Store on Windows", "WSA Play Store", "install WSA", "Android apps on Windows 11", "Android apps on Windows 10", "WSA with Google Play", "MindTheGapps", "WSA download", "run Android apps on PC", "WSA setup", "Android subsystem installer", "WSA 2407.40000.4.0", "WSA Pacman", "APK installer Windows", "virtualization bypass WSA", "WSA repair tool", "one-click WSA install"],
     "problemKeywords": ["WSA not working", "WSA crashing after launch", "Play Store not working WSA", "WSA apps closing immediately", "WSA stuck on loading screen", "WSA won't start", "WsaClient.exe crash", "WSA unable to start", "WSA apps freeze on logo screen", "WSA apps close without error", "WSA not working after Windows update", "WSA apps crash after few seconds", "Play Store crashes when installing apps", "WSA not working on Windows 10", "WSA not working on Windows 11 24H2", "WSA stack buffer overrun error", "WSA ARM translation layer not working", "WSA libhoudini crashing", "WSA apps not working after Windows update KB5072033", "WSA Play Protect uncertified", "WSA apps lagging or running slow", "WSA graphics not working no GPU", "WSA unable to connect ADB", "WSA can't install apps from Play Store", "WSA no display but sound works"],
     "solutionKeywords": ["how to fix WSA not working", "how to fix WSA crashing", "fix Play Store not working on WSA", "WSA repair reset", "WSA reinstall fix apps crashing", "fix WSA after Windows update", "WSA enable virtualization fix", "how to fix WSA apps closing", "WSA terminate and repair", "fix WsaClient.exe error", "WSA disable antivirus fix", "WSA safe mode install workaround", "fix WSA stack buffer overrun", "how to fix WSA lag", "WSA change date fix apps crashing", "WSA uninstall Windows update fix", "WSA install NoGApps then GApps workaround", "WSA clear cache fix crash", "how to reset Windows Subsystem for Android", "WSA fix for Windows 10", "WSA continuous mode fix apps close", "WSA WSAPatch fix crash", "WSA libhoudini KernelSU module fix"],
 
@@ -265,6 +265,6 @@
   },
   "social": [
     { "name": "YouTube", "url": "https://www.youtube.com/@AT_Tech_Zone" },
-    { "name": "GitHub", "url": "https://github.com/WSA-Installer/wsa-website" }
+    { "name": "GitHub", "url": "https://github.com/WSA-Next/wsa-website" }
   ]
 }
