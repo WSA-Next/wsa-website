@@ -211,7 +211,7 @@ export default function PIPVideoPlayer() {
 
           <div className="p-4">
             <h3 className="text-xs font-bold text-accent-primary line-clamp-1 uppercase tracking-wide">
-              {videoTitle || "WSA Installer Guide"}
+              {videoTitle || "WSA Next Guide"}
             </h3>
             <p className="mt-1 text-xs font-medium text-text-secondary line-clamp-1 leading-snug">
               {pip.description}
