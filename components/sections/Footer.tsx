@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="md:col-span-2">
             <Link className="inline-flex items-center gap-3 mb-3" href="/">
-              <img src="/images/logo-64.png" alt="WSA Installer" width={32} height={32} className="drop-shadow-lg rounded-lg" />
+              <img src="/images/logo-64.png" alt="WSA Next" width={32} height={32} className="drop-shadow-lg rounded-lg" />
               <span className="text-xl font-semibold text-text-primary">
                 WSA <span className="font-bold text-accent-primary">Installer</span>
               </span>
