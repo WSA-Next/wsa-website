@@ -88,7 +88,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "quote",
         text: "WSA was Microsoft's answer to 'why can't I just run my phone apps on my laptop?'",
-        author: "WSA Installer Team",
+        author: "WSA Next Team",
       },
       h2("What You Get Out of the Box"),
       {
@@ -105,7 +105,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "info",
-        text: "WSA is not a full Android desktop, not a phone emulator with a skin, and not Google-certified. It ships without the Google Play Store by default — that's where tools like WSA Installer come in.",
+        text: "WSA is not a full Android desktop, not a phone emulator with a skin, and not Google-certified. It ships without the Google Play Store by default — that's where tools like WSA Next come in.",
       },
       h2("How People Use It Today"),
       {
@@ -114,7 +114,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ready to try it? The WSA Installer project automates the entire setup — including Play Store — in a single click. Continue to the architecture deep-dive to see how it all works under the hood.",
+        text: "Ready to try it? The WSA Next project automates the entire setup — including Play Store — in a single click. Continue to the architecture deep-dive to see how it all works under the hood.",
       },
     ],
   },
@@ -164,10 +164,10 @@ export const BLOG_POSTS: BlogPost[] = [
         type: "p",
         text: "When you launch an Android app, the subsystem starts its activity, and the Windows broker creates a native window that mirrors the app's surface. Clipboard, file picks, and notifications are bridged through the Windows App SDK so the experience feels local. This is nearly identical in spirit to how WSLg remotes Linux GUI apps via RDP.",
       },
-      h2("Where WSA Installer Fits"),
+      h2("Where WSA Next Fits"),
       {
         type: "p",
-        text: "Microsoft's official path only delivered Amazon Appstore apps. WSA Installer extends the platform by patching Google Play Services and the Play Store onto the subsystem, enabling the full Android app catalog — all while keeping the same underlying architecture described here.",
+        text: "Microsoft's official path only delivered Amazon Appstore apps. WSA Next extends the platform by patching Google Play Services and the Play Store onto the subsystem, enabling the full Android app catalog — all while keeping the same underlying architecture described here.",
       },
     ],
   },
@@ -200,7 +200,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Do They Conflict?"),
       {
         type: "p",
-        text: "No. WSA actually depends on the Virtual Machine Platform that WSL also uses. Enabling one makes enabling the other easier. WSA Installer automatically enables VirtualMachinePlatform and Hyper-V prerequisites for you.",
+        text: "No. WSA actually depends on the Virtual Machine Platform that WSL also uses. Enabling one makes enabling the other easier. WSA Next automatically enables VirtualMachinePlatform and Hyper-V prerequisites for you.",
       },
       {
         type: "callout",
@@ -239,7 +239,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Virtualization Is Non-Negotiable"),
       {
         type: "p",
-        text: "WSA's VM cannot start without hardware-assisted virtualization. If your BIOS has VT-x/AMD-V disabled, the subsystem fails to launch. WSA Installer detects this with five independent methods (CPUID, wmic, systeminfo, PowerShell, registry) before attempting install.",
+        text: "WSA's VM cannot start without hardware-assisted virtualization. If your BIOS has VT-x/AMD-V disabled, the subsystem fails to launch. WSA Next detects this with five independent methods (CPUID, wmic, systeminfo, PowerShell, registry) before attempting install.",
       },
       {
         type: "code",
@@ -254,7 +254,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("The Windows Features"),
       {
         type: "p",
-        text: "WSA requires Virtual Machine Platform and (recommended) Hyper-V. WSA Installer enables these automatically with administrator rights — no manual 'Windows Features' dialog hunting required.",
+        text: "WSA requires Virtual Machine Platform and (recommended) Hyper-V. WSA Next enables these automatically with administrator rights — no manual 'Windows Features' dialog hunting required.",
       },
       {
         type: "code",
@@ -320,17 +320,17 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("2025 — Shutdown"),
       {
         type: "p",
-        text: "On March 5, 2025, Microsoft ended support for WSA. The Amazon Appstore on Windows stopped functioning. WSA Installer and community builds (WSABuilds) became the primary way to keep WSA alive.",
+        text: "On March 5, 2025, Microsoft ended support for WSA. The Amazon Appstore on Windows stopped functioning. WSA Next and community builds (WSABuilds) became the primary way to keep WSA alive.",
       },
       {
         type: "callout",
         tone: "warning",
-        text: "After the cutoff, the official Amazon Appstore path no longer works. Use WSA Installer with the Play Store patch to keep installing apps.",
+        text: "After the cutoff, the official Amazon Appstore path no longer works. Use WSA Next with the Play Store patch to keep installing apps.",
       },
       h2("Why It Mattered"),
       {
         type: "p",
-        text: "For three years WSA was the cleanest way to run Android on a PC. Its death left a gap that open-source tooling — and projects like WSA Installer — now fill.",
+        text: "For three years WSA was the cleanest way to run Android on a PC. Its death left a gap that open-source tooling — and projects like WSA Next — now fill.",
       },
     ],
   },
@@ -371,7 +371,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "tip",
-        text: "WSA Installer does not rely on Microsoft's store. It downloads community WSA builds and patches Play Store directly, so it works fully after deprecation.",
+        text: "WSA Next does not rely on Microsoft's store. It downloads community WSA builds and patches Play Store directly, so it works fully after deprecation.",
       },
       h2("Should You Keep Using WSA?"),
       {
@@ -393,7 +393,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Anatomy of a Build String"),
       {
         type: "p",
-        text: "Take the final build: 2407.40000.4.0. The first part (2407) is the year/month it was compiled (2024-07). The middle (40000.4.0) is the Android platform/framework version it maps to. WSA Installer defaults to 2407.40000.4.0 because it is the last and most compatible release.",
+        text: "Take the final build: 2407.40000.4.0. The first part (2407) is the year/month it was compiled (2024-07). The middle (40000.4.0) is the Android platform/framework version it maps to. WSA Next defaults to 2407.40000.4.0 because it is the last and most compatible release.",
       },
       h2("Why the Build Matters"),
       {
@@ -407,12 +407,12 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "info",
-        text: "WSA Installer auto-selects the 2407.40000.4.0 build so you don't have to track version strings yourself.",
+        text: "WSA Next auto-selects the 2407.40000.4.0 build so you don't have to track version strings yourself.",
       },
       h2("Community Builds"),
       {
         type: "p",
-        text: "Projects like WSABuilds republish Microsoft's builds with optional GApps/NoGApps variants. WSA Installer can consume these directly, including the offline bundle.wsa for air-gapped installs.",
+        text: "Projects like WSABuilds republish Microsoft's builds with optional GApps/NoGApps variants. WSA Next can consume these directly, including the offline bundle.wsa for air-gapped installs.",
       },
     ],
   },
@@ -446,12 +446,12 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "As of March 2025 this path is dead. The Amazon Appstore on Windows no longer serves apps. Use WSA Installer instead.",
+        text: "As of March 2025 this path is dead. The Amazon Appstore on Windows no longer serves apps. Use WSA Next instead.",
       },
       h2("The Limitations"),
       {
         type: "p",
-        text: "The official path only exposed Amazon's curated catalog — no Google Play Store, no sideloading convenience, and no Windows 10 support. Those gaps are exactly what WSA Installer was built to close.",
+        text: "The official path only exposed Amazon's curated catalog — no Google Play Store, no sideloading convenience, and no Windows 10 support. Those gaps are exactly what WSA Next was built to close.",
       },
     ],
   },
@@ -468,7 +468,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("When to Go Manual"),
       {
         type: "p",
-        text: "Manual install is the foundation every GUI tool builds on. It's useful for offline PCs, automation, and understanding what WSA Installer automates for you.",
+        text: "Manual install is the foundation every GUI tool builds on. It's useful for offline PCs, automation, and understanding what WSA Next automates for you.",
       },
       h2("Prerequisites"),
       {
@@ -482,7 +482,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Developer Mode is required to sideload the unsigned bundle. WSA Installer enables it automatically.",
+        text: "Developer Mode is required to sideload the unsigned bundle. WSA Next enables it automatically.",
       },
       h2("The Commands"),
       {
@@ -502,30 +502,30 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Why Most People Don't"),
       {
         type: "p",
-        text: "Manual install is fiddly: you must pick the right build, enable features, sideload, configure ADB, and separately patch Play Store. WSA Installer collapses all of this into one administrator-run wizard.",
+        text: "Manual install is fiddly: you must pick the right build, enable features, sideload, configure ADB, and separately patch Play Store. WSA Next collapses all of this into one administrator-run wizard.",
       },
     ],
   },
   {
-    slug: "wsa-installer-how-it-works",
-    title: "Inside WSA Installer: The 6 Automated Phases",
+    slug: "wsa-next-how-it-works",
+    title: "Inside WSA Next: The 6 Automated Phases",
     date: "2026-04-02",
     excerpt:
-      "A tour of how WSA Installer turns a 228 MB setup file into a running Android subsystem with Play Store — in one click.",
-    tags: ["wsa-installer", "how-it-works", "architecture", "play-store"],
+      "A tour of how WSA Next turns a 228 MB setup file into a running Android subsystem with Play Store — in one click.",
+    tags: ["wsa-next", "how-it-works", "architecture", "play-store"],
     readTime: "8 min read",
     gradient: GRAD[8],
     series: {
-      name: "Inside WSA Installer",
+      name: "Inside WSA Next",
       part: 1,
       total: 1,
-      posts: [{ slug: "wsa-installer-how-it-works", title: "Inside WSA Installer: The 6 Automated Phases" }],
+      posts: [{ slug: "wsa-next-how-it-works", title: "Inside WSA Next: The 6 Automated Phases" }],
     },
     body: [
       h2("Why a Tool at All?"),
       {
         type: "p",
-        text: "Installing WSA correctly means enabling Windows features, downloading the right build, extracting a 7z archive, patching binaries, registering the subsystem, and integrating Play Store. WSA Installer automates every step through a 5-step frameless wizard.",
+        text: "Installing WSA correctly means enabling Windows features, downloading the right build, extracting a 7z archive, patching binaries, registering the subsystem, and integrating Play Store. WSA Next automates every step through a 5-step frameless wizard.",
       },
       h2("Phase 1 — Smart System Scan"),
       {
@@ -569,7 +569,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Running WSA on Windows 10 with WSAPatch",
     date: "2026-03-22",
     excerpt:
-      "Windows 10 isn't officially supported — but WSA Installer's WSAPatch fix makes it work by binary-patching WsaClient.exe.",
+      "Windows 10 isn't officially supported — but WSA Next's WSAPatch fix makes it work by binary-patching WsaClient.exe.",
     tags: ["wsa", "windows-10", "wsapatch", "fix"],
     readTime: "6 min read",
     gradient: GRAD[4],
@@ -587,7 +587,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "info",
-        text: "WSA Installer applies WSAPatch automatically when it detects Windows 10 — you don't run anything extra.",
+        text: "WSA Next applies WSAPatch automatically when it detects Windows 10 — you don't run anything extra.",
       },
       h2("Requirements on Windows 10"),
       {
@@ -631,7 +631,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "Environments where download ports are blocked",
         ],
       },
-      h2("How WSA Installer Uses It"),
+      h2("How WSA Next Uses It"),
       {
         type: "p",
         text: "Point the installer at bundle.wsa (or place it next to the setup file) and it extracts the matching package locally, skipping the parallel download phase entirely. The Play Store patch still runs normally.",
@@ -655,7 +655,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Patching Google Play Store onto WSA",
     date: "2026-03-08",
     excerpt:
-      "MindTheGapps 13 + MagiskOnWSALocal: how WSA Installer brings the full Play Store catalog to your subsystem.",
+      "MindTheGapps 13 + MagiskOnWSALocal: how WSA Next brings the full Play Store catalog to your subsystem.",
     tags: ["wsa", "play-store", "gapps", "magisk"],
     readTime: "7 min read",
     gradient: GRAD[3],
@@ -676,12 +676,12 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("The Patching Flow"),
       {
         type: "p",
-        text: "WSA Installer runs MagiskOnWSALocal with MindTheGapps selected. It locates the extracted WSA folder, verifies the GApps archive, extracts and patches the system image, then re-signs it so Android accepts the modified packages.",
+        text: "WSA Next runs MagiskOnWSALocal with MindTheGapps selected. It locates the extracted WSA folder, verifies the GApps archive, extracts and patches the system image, then re-signs it so Android accepts the modified packages.",
       },
       h2("Automating ADB Authorization"),
       {
         type: "p",
-        text: "Play Store needs ADB debugging authorized once. WSA Installer drives the ADB dialog with pywinauto GUI automation, clicking 'Allow' so you never touch a command prompt.",
+        text: "Play Store needs ADB debugging authorized once. WSA Next drives the ADB dialog with pywinauto GUI automation, clicking 'Allow' so you never touch a command prompt.",
       },
       {
         type: "callout",
@@ -728,7 +728,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "tip",
-        text: "WSA Installer lets you choose 'Install WSA Basic' (NoGApps) up front, then add Aurora Store manually for a Google-free workflow.",
+        text: "WSA Next lets you choose 'Install WSA Basic' (NoGApps) up front, then add Aurora Store manually for a Google-free workflow.",
       },
       h2("Which Should You Pick?"),
       {
@@ -760,7 +760,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "list",
         items: [
-          "MindTheGapps 13 — full Google stack (default in WSA Installer)",
+          "MindTheGapps 13 — full Google stack (default in WSA Next)",
           "NoGApps — no Google services, lightest option",
           "NikGApps / BitGApps — alternative GApps builds with different app sets",
         ],
@@ -768,7 +768,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Root: Magisk vs KernelSU"),
       {
         type: "p",
-        text: "MagiskOnWSALocal is the standard root path WSA Installer uses for Play Store patching. Advanced users can swap to KernelSU for a kernel-level root manager with different module support.",
+        text: "MagiskOnWSALocal is the standard root path WSA Next uses for Play Store patching. Advanced users can swap to KernelSU for a kernel-level root manager with different module support.",
       },
       h2("Useful Properties"),
       {
@@ -779,7 +779,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Rooting changes the security model. Only root if you understand the implications; WSA Installer's default patched build is sufficient for most users.",
+        text: "Rooting changes the security model. Only root if you understand the implications; WSA Next's default patched build is sufficient for most users.",
       },
       h2("Themes & Launchers"),
       {
@@ -818,7 +818,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "tip",
-        text: "WSA Installer automates ADB authorization during Play Store patching, so you rarely need these commands — but they're the fallback for any APK.",
+        text: "WSA Next automates ADB authorization during Play Store patching, so you rarely need these commands — but they're the fallback for any APK.",
       },
       h2("When Sideloading Is Best"),
       {
@@ -847,7 +847,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Symptom: Apps Close Immediately"),
       {
         type: "p",
-        text: "Often caused by a Windows Update that shifted the subsystem's expected environment, or a GApps build incompatibility. First try the WSA Installer repair dialog (detect → stop → backup → reinstall).",
+        text: "Often caused by a Windows Update that shifted the subsystem's expected environment, or a GApps build incompatibility. First try the WSA Next repair dialog (detect → stop → backup → reinstall).",
       },
       h2("Symptom: WSA Won't Start After a KB Update"),
       {
@@ -855,7 +855,7 @@ export const BLOG_POSTS: BlogPost[] = [
         items: [
           "Updates like KB5062553 have broken GApps builds",
           "Fix: repair WSA, or switch to a NoGApps + Aurora Store setup",
-          "Fix: re-run WSA Installer's Play Store patch",
+          "Fix: re-run WSA Next's Play Store patch",
         ],
       },
       {
@@ -871,7 +871,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Symptom: Play Store Crashes Installing Apps"),
       {
         type: "p",
-        text: "Clear Play Store / Play Services data from Android Settings, or switch to NoGApps + Aurora Store. WSA Installer's repair flow resets these cleanly.",
+        text: "Clear Play Store / Play Services data from Android Settings, or switch to NoGApps + Aurora Store. WSA Next's repair flow resets these cleanly.",
       },
       h2("The 4-Step Repair Dialog"),
       {
@@ -895,7 +895,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Sharing Files Between Windows and WSA via WebDAV",
     date: "2026-03-31",
     excerpt:
-      "WSA Installer mounts your Android filesystem as X:/ and R:/ drives — here's how the WebDAV bridge works and how to use it.",
+      "WSA Next mounts your Android filesystem as X:/ and R:/ drives — here's how the WebDAV bridge works and how to use it.",
     tags: ["wsa", "file-sharing", "webdav", "tips"],
     readTime: "5 min read",
     gradient: GRAD[5],
@@ -908,7 +908,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("The WebDAV Solution"),
       {
         type: "p",
-        text: "WSA Installer's WSABackgroundService starts a WebDAV server inside the subsystem and mounts it over ADB as Windows drive letters — X:/ for the Android internal storage and R:/ for a shared root.",
+        text: "WSA Next's WSABackgroundService starts a WebDAV server inside the subsystem and mounts it over ADB as Windows drive letters — X:/ for the Android internal storage and R:/ for a shared root.",
       },
       h2("Using the Drives"),
       {
@@ -988,7 +988,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Cap the RAM"),
       {
         type: "p",
-        text: "The subsystem reserves memory at boot. On 8 GB machines, limit it so Chrome and WSA don't fight. WSA Installer's config lets you tune the allocation per machine.",
+        text: "The subsystem reserves memory at boot. On 8 GB machines, limit it so Chrome and WSA don't fight. WSA Next's config lets you tune the allocation per machine.",
       },
       h2("Don't Leave It Running Idle"),
       {
@@ -1041,12 +1041,12 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "warning",
-        text: "Only download from trusted mirrors. WSA Installer fetches from the official WSA-Installer GitHub releases and verifies SHA-256 before use.",
+        text: "Only download from trusted mirrors. WSA Next fetches from the official WSA-Next GitHub releases and verifies SHA-256 before use.",
       },
-      h2("How WSA Installer Uses Them"),
+      h2("How WSA Next Uses Them"),
       {
         type: "p",
-        text: "WSA Installer points at the WSA-Installer releases for both the setup EXE and bundle.wsa, and can consume WSABuilds-format archives. You never hand-edit URLs — the installer resolves the right build (2407.40000.4.0) for you.",
+        text: "WSA Next points at the WSA-Next releases for both the setup EXE and bundle.wsa, and can consume WSABuilds-format archives. You never hand-edit URLs — the installer resolves the right build (2407.40000.4.0) for you.",
       },
       h2("Staying Safe"),
       {
@@ -1061,18 +1061,18 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "building-wsa-installer",
-    title: "Building WSA Installer: Python, Rust & Flet",
+    title: "Building WSA Next: Python, Rust & Flet",
     date: "2026-04-10",
     excerpt:
-      "A behind-the-scenes look at how WSA Installer is built — the Flet GUI, the Rust security gateway, and the NSIS packaging pipeline.",
-    tags: ["wsa-installer", "architecture", "python", "rust"],
+      "A behind-the-scenes look at how WSA Next is built — the Flet GUI, the Rust security gateway, and the NSIS packaging pipeline.",
+    tags: ["wsa-next", "architecture", "python", "rust"],
     readTime: "7 min read",
     gradient: GRAD[8],
     body: [
       h2("The Stack"),
       {
         type: "p",
-        text: "WSA Installer is a Windows desktop app built around a Python core with a Flet (Flutter) GUI, protected by native Rust modules, and packaged with NSIS. The result is a ~228 MB setup that runs completely offline after install.",
+        text: "WSA Next is a Windows desktop app built around a Python core with a Flet (Flutter) GUI, protected by native Rust modules, and packaged with NSIS. The result is a ~228 MB setup that runs completely offline after install.",
       },
       h2("Flet GUI (app.py)"),
       {
@@ -1107,7 +1107,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Why This Matters to Users"),
       {
         type: "p",
-        text: "All of this engineering exists so that end users get one administrator-run wizard that 'just works' — no manual DISM, no ADB commands, no hunting for builds. That's the whole point of WSA Installer.",
+        text: "All of this engineering exists so that end users get one administrator-run wizard that 'just works' — no manual DISM, no ADB commands, no hunting for builds. That's the whole point of WSA Next.",
       },
     ],
   },
@@ -1115,15 +1115,15 @@ export const BLOG_POSTS: BlogPost[] = [
   /* ============================ G. NEW FEATURES ============================ */
   {
     slug: "wsa-installer-v1-2-new-features",
-    title: "WSA Installer v1.2: WSA Pacman, APK Handler & Virtualization Bypass",
+    title: "WSA Next v1.2: WSA Pacman, APK Handler & Virtualization Bypass",
     date: "2026-08-19",
     excerpt:
       "The biggest update yet — double-click APK installs, Windows Explorer integration, 3-phase system check, and automatic virtualization fixes.",
-    tags: ["wsa-installer", "new-features", "apk", "pacman", "virtualization", "windows-10", "windows-11"],
+    tags: ["wsa-next", "new-features", "apk", "pacman", "virtualization", "windows-10", "windows-11"],
     readTime: "12 min read",
     gradient: GRAD[8],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 1,
       total: 6,
       posts: [
@@ -1139,12 +1139,12 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("What's New in v1.2"),
       {
         type: "p",
-        text: "WSA Installer v1.2 is the biggest update since launch. It introduces WSA Pacman for double-click APK installation, an APK File Handler for Windows Explorer integration, a 3-phase system check, and automatic virtualization bypass for compatibility issues.",
+        text: "WSA Next v1.2 is the biggest update since launch. It introduces WSA Pacman for double-click APK installation, an APK File Handler for Windows Explorer integration, a 3-phase system check, and automatic virtualization bypass for compatibility issues.",
       },
       {
         type: "callout",
         tone: "tip",
-        text: "This update transforms WSA Installer from a setup tool into a complete Android app management platform on Windows.",
+        text: "This update transforms WSA Next from a setup tool into a complete Android app management platform on Windows.",
       },
 
       h2("Deep Dive Series"),
@@ -1187,7 +1187,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("APK File Handler — Explorer Integration"),
       {
         type: "p",
-        text: "WSA Installer registers itself as the Windows handler for APK files. This means APK files get custom icons in Explorer, and double-clicking them opens WSA Pacman automatically.",
+        text: "WSA Next registers itself as the Windows handler for APK files. This means APK files get custom icons in Explorer, and double-clicking them opens WSA Pacman automatically.",
       },
       {
         type: "list",
@@ -1238,12 +1238,12 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Win10/Win11 Detection"),
       {
         type: "p",
-        text: "WSA Installer now detects your Windows version and uses the appropriate GitHub API source. Windows 10 users get WSAPatch-compatible builds, while Windows 11 users get the standard builds.",
+        text: "WSA Next now detects your Windows version and uses the appropriate GitHub API source. Windows 10 users get WSAPatch-compatible builds, while Windows 11 users get the standard builds.",
       },
       {
         type: "code",
         lang: "python",
-        code: "# Detection logic in app.py\nif sys.getwindowsversion().major >= 10:\n    if sys.getwindowsversion().build >= 22000:\n        # Windows 11 — use standard builds\n        source = \"WSA-Installer/wsa-installer\"\n    else:\n        # Windows 10 — use WSAPatch builds\n        source = \"WSA-Installer/wsa-installer-win10\"",
+        code: "# Detection logic in app.py\nif sys.getwindowsversion().major >= 10:\n    if sys.getwindowsversion().build >= 22000:\n        # Windows 11 — use standard builds\n        source = \"WSA-Next/wsa-installer\"\n    else:\n        # Windows 10 — use WSAPatch builds\n        source = \"WSA-Next/wsa-installer-win10\"",
       },
 
       h2("Updated Installation Flow"),
@@ -1301,7 +1301,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("What's Next"),
       {
         type: "p",
-        text: "With v1.2, WSA Installer becomes a complete Android app management platform on Windows. Future updates will add:",
+        text: "With v1.2, WSA Next becomes a complete Android app management platform on Windows. Future updates will add:",
       },
       {
         type: "list",
@@ -1316,7 +1316,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "quote",
         text: "v1.2 is just the beginning. We're building the ultimate Android-on-Windows platform.",
-        author: "WSA Installer Team",
+        author: "WSA Next Team",
       },
     ],
   },
@@ -1328,11 +1328,11 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "2026-08-19",
     excerpt:
       "How WSA Pacman turns Windows Explorer into an Android app installer — just double-click any APK, XAPK, or APKS file.",
-    tags: ["wsa-installer", "wsa-pacman", "apk", "adb", "how-it-works"],
+    tags: ["wsa-next", "wsa-pacman", "apk", "adb", "how-it-works"],
     readTime: "8 min read",
     gradient: GRAD[0],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 1,
       total: 5,
       posts: [
@@ -1358,7 +1358,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("The Solution: WSA Pacman"),
       {
         type: "p",
-        text: "WSA Pacman is a new feature in WSA Installer v1.2 that lets you install any APK by simply double-clicking it in Windows Explorer. It handles everything automatically.",
+        text: "WSA Pacman is a new feature in WSA Next v1.2 that lets you install any APK by simply double-clicking it in Windows Explorer. It handles everything automatically.",
       },
 
       h2("How It Works"),
@@ -1438,7 +1438,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Creates a Windows shortcut on the desktop with the app's icon (watermarked with the WSA Installer logo).",
+        text: "Creates a Windows shortcut on the desktop with the app's icon (watermarked with the WSA Next logo).",
       },
 
       h2("Supported Formats"),
@@ -1533,15 +1533,15 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: "apk-file-handler-explorer-integration",
-    title: "APK File Handler: How WSA Installer Integrates with Windows Explorer",
+    title: "APK File Handler: How WSA Next Integrates with Windows Explorer",
     date: "2026-08-19",
     excerpt:
       "Making APK files feel native in Windows — custom icons, double-click install, and Registry integration.",
-    tags: ["wsa-installer", "apk", "windows", "registry", "shell-extension"],
+    tags: ["wsa-next", "apk", "windows", "registry", "shell-extension"],
     readTime: "7 min read",
     gradient: GRAD[1],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 2,
       total: 5,
       posts: [
@@ -1556,7 +1556,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("The Goal"),
       {
         type: "p",
-        text: "APK files should feel like native Windows files — with custom icons, double-click functionality, and proper file associations. WSA Installer v1.2 makes this happen through Windows Registry integration and a COM-based shell extension.",
+        text: "APK files should feel like native Windows files — with custom icons, double-click functionality, and proper file associations. WSA Next v1.2 makes this happen through Windows Registry integration and a COM-based shell extension.",
       },
 
       h2("Registry Integration"),
@@ -1566,7 +1566,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "WSA Installer registers ProgIDs for 5 APK formats in the Windows Registry:",
+        text: "WSA Next registers ProgIDs for 5 APK formats in the Windows Registry:",
       },
       {
         type: "code",
@@ -1626,13 +1626,13 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "tip",
-        text: "The shell extension caches extracted icons to avoid re-processing the same APK file. Cache is stored in %LOCALAPPDATA%\\WSA Installer\\IconCache\\",
+        text: "The shell extension caches extracted icons to avoid re-processing the same APK file. Cache is stored in %LOCALAPPDATA%\\WSA Next\\IconCache\\",
       },
 
       h2("Registration Process"),
       {
         type: "p",
-        text: "During installation, WSA Installer registers the APK handler:",
+        text: "During installation, WSA Next registers the APK handler:",
       },
       {
         type: "list",
@@ -1661,14 +1661,14 @@ export const BLOG_POSTS: BlogPost[] = [
           "Watermark is 16x16 pixels",
           "Placed in bottom-right corner",
           "Uses alpha blending for transparency",
-          "Shows WSA Installer logo",
+          "Shows WSA Next logo",
         ],
       },
 
       h2("Unregistration"),
       {
         type: "p",
-        text: "When uninstalling WSA Installer, all Registry entries are cleaned up:",
+        text: "When uninstalling WSA Next, all Registry entries are cleaned up:",
       },
       {
         type: "list",
@@ -1711,15 +1711,15 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: "three-phase-system-check-explained",
-    title: "3-Phase System Check: How WSA Installer Validates Your System",
+    title: "3-Phase System Check: How WSA Next Validates Your System",
     date: "2026-08-19",
     excerpt:
       "A deep dive into the 3-phase system check that catches issues before they become problems.",
-    tags: ["wsa-installer", "system-check", "virtualization", "troubleshooting"],
+    tags: ["wsa-next", "system-check", "virtualization", "troubleshooting"],
     readTime: "9 min read",
     gradient: GRAD[3],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 3,
       total: 5,
       posts: [
@@ -1734,7 +1734,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Why 3 Phases?"),
       {
         type: "p",
-        text: "Previous versions of WSA Installer did basic system checks. v1.2 introduces a comprehensive 3-phase validation that catches issues early and provides automatic fixes.",
+        text: "Previous versions of WSA Next did basic system checks. v1.2 introduces a comprehensive 3-phase validation that catches issues early and provides automatic fixes.",
       },
       {
         type: "callout",
@@ -1842,12 +1842,12 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         type: "p",
-        text: "WSA Installer maintains a cache of previously downloaded bundles:",
+        text: "WSA Next maintains a cache of previously downloaded bundles:",
       },
       {
         type: "code",
         lang: "text",
-        code: "%TEMP%\\WSA-Installer\\\n├── bundle_wsa_2407.40000.4.0.7z\n├── bundle_wsa_2407.40000.4.0.hash\n└── bundle_wsa_2407.40000.4.0.extracted\\",
+        code: "%TEMP%\\WSA-Next\\\n├── bundle_wsa_2407.40000.4.0.7z\n├── bundle_wsa_2407.40000.4.0.hash\n└── bundle_wsa_2407.40000.4.0.extracted\\",
       },
 
       h2("Phase 3: Virtualization Bypass"),
@@ -1875,7 +1875,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("Error Reporting"),
       {
         type: "p",
-        text: "If any phase fails, WSA Installer shows a detailed error report:",
+        text: "If any phase fails, WSA Next shows a detailed error report:",
       },
       {
         type: "list",
@@ -1917,15 +1917,15 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: "virtualization-bypass-auto-fix",
-    title: "Virtualization Bypass: How WSA Installer Auto-Fixes Compatibility Issues",
+    title: "Virtualization Bypass: How WSA Next Auto-Fixes Compatibility Issues",
     date: "2026-08-19",
     excerpt:
       "The 6 automatic fixes that make WSA work on systems with virtualization problems.",
-    tags: ["wsa-installer", "virtualization", "hyper-v", "troubleshooting", "windows-10"],
+    tags: ["wsa-next", "virtualization", "hyper-v", "troubleshooting", "windows-10"],
     readTime: "10 min read",
     gradient: GRAD[4],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 4,
       total: 5,
       posts: [
@@ -1974,7 +1974,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "callout",
         tone: "info",
-        text: "Hyper-V enablement may require a restart. WSA Installer will prompt you if needed.",
+        text: "Hyper-V enablement may require a restart. WSA Next will prompt you if needed.",
       },
 
       h2("Fix 2: Problematic KB Uninstall"),
@@ -2166,15 +2166,15 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: "win10-win11-detection-smart-build",
-    title: "Win10/Win11 Detection: How WSA Installer Selects the Right Build",
+    title: "Win10/Win11 Detection: How WSA Next Selects the Right Build",
     date: "2026-08-19",
     excerpt:
       "Smart detection that ensures Windows 10 users get WSAPatch builds while Windows 11 users get standard builds.",
-    tags: ["wsa-installer", "windows-10", "windows-11", "wsapatch", "detection"],
+    tags: ["wsa-next", "windows-10", "windows-11", "wsapatch", "detection"],
     readTime: "6 min read",
     gradient: GRAD[6],
     series: {
-      name: "WSA Installer v1.2 Deep Dive",
+      name: "WSA Next v1.2 Deep Dive",
       part: 5,
       total: 5,
       posts: [
@@ -2195,7 +2195,7 @@ export const BLOG_POSTS: BlogPost[] = [
       h2("How Detection Works"),
       {
         type: "p",
-        text: "WSA Installer uses Windows build numbers to determine your OS version:",
+        text: "WSA Next uses Windows build numbers to determine your OS version:",
       },
       {
         type: "code",
@@ -2228,7 +2228,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: "code",
         lang: "text",
-        code: "Source: WSA-Installer/wsa-installer\nBuild: 2407.40000.4.0\nArchitecture: x64\nGApps: MindTheGapps 13.0",
+        code: "Source: WSA-Next/wsa-installer\nBuild: 2407.40000.4.0\nArchitecture: x64\nGApps: MindTheGapps 13.0",
       },
 
       h2("Windows 10 Path"),
