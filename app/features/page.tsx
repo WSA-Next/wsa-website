@@ -87,7 +87,7 @@ export default function FeaturesPage() {
               <div className="relative aspect-video rounded-xl overflow-hidden border border-border-primary shadow-2xl">
                 <VideoAdPlayer
                   videoUrl={pip.videoUrl}
-                  title="WSA Installer Demo"
+                  title="WSA Next Demo"
                   className="absolute inset-0"
                 />
               </div>
@@ -156,7 +156,7 @@ export default function FeaturesPage() {
               <div className="rounded-xl border border-border-primary bg-gradient-to-br from-bg-secondary to-bg-tertiary backdrop-blur-sm transition-all duration-300 hover:border-accent-primary/30 hover:shadow-glow-subtle h-full">
                 <div className="p-6">
                   <h3 className="text-lg font-semibold text-text-primary group-hover:text-accent-primary transition-colors mb-2">Screenshots</h3>
-                  <p className="text-sm text-text-secondary">See WSA Installer in action with screenshots of every feature.</p>
+                  <p className="text-sm text-text-secondary">See WSA Next in action with screenshots of every feature.</p>
                 </div>
               </div>
             </Link>
@@ -164,7 +164,7 @@ export default function FeaturesPage() {
               <div className="rounded-xl border border-border-primary bg-gradient-to-br from-bg-secondary to-bg-tertiary backdrop-blur-sm transition-all duration-300 hover:border-accent-primary/30 hover:shadow-glow-subtle h-full">
                 <div className="p-6">
                   <h3 className="text-lg font-semibold text-text-primary group-hover:text-accent-primary transition-colors mb-2">Download</h3>
-                  <p className="text-sm text-text-secondary">Get WSA Installer for free. Open source under MIT License.</p>
+                  <p className="text-sm text-text-secondary">Explore WSA Next under its source-available license. Review the terms before use or redistribution.</p>
                 </div>
               </div>
             </Link>
@@ -184,7 +184,7 @@ export default function FeaturesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-2xl font-bold text-text-primary mb-4">Ready to get started?</h2>
-            <p className="text-text-secondary mb-6">Download WSA Installer and take control of Android on Windows today.</p>
+            <p className="text-text-secondary mb-6">Download WSA Next and take control of Android on Windows today.</p>
             <a href="/downloads" className="inline-flex items-center justify-center px-6 py-3 text-base font-medium rounded-lg bg-button-primary text-bg-primary hover:bg-button-primary-hover hover:shadow-glow transition-all">
               Download Now
             </a>

@@ -77,14 +77,14 @@ export default function GalleryPage() {
           <div className="mb-8 animate-fade-in text-center">
             <h1 className="text-2xl md:text-3xl font-bold text-text-primary">Screenshots &amp; Videos</h1>
             <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">
-              See WSA Installer in action
+              See WSA Next in action
             </p>
           </div>
           <div className="max-w-4xl mx-auto">
             <div className="relative aspect-video rounded-xl overflow-hidden border border-border-primary shadow-2xl">
               <VideoAdPlayer
                 videoUrl={pip.videoUrl}
-                title="WSA Installer - Installation Guide"
+                title="WSA Next - Installation Guide"
                 className="absolute inset-0"
               />
             </div>
@@ -100,7 +100,7 @@ export default function GalleryPage() {
               {CONTENT.gallery?.title || "Screenshots"}
             </h2>
             <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">
-              {CONTENT.gallery?.description || "Browse through the WSA Installer interface"}
+              {CONTENT.gallery?.description || "Browse through the WSA Next interface"}
             </p>
           </div>
 
@@ -174,7 +174,7 @@ export default function GalleryPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap justify-center gap-6 text-sm">
             <a href="/features" className="text-accent-primary hover:underline">Explore all features →</a>
-            <a href="/downloads" className="text-accent-primary hover:underline">Download WSA Installer →</a>
+            <a href="/downloads" className="text-accent-primary hover:underline">Download WSA Next →</a>
           </div>
         </div>
       </section>

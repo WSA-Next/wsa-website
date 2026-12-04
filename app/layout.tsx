@@ -70,7 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem("wsa-installer-theme");var r=t;if(!t||t==="system"){r=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=r}catch(e){document.documentElement.dataset.theme="dark"}})();`,
+            __html: `(function(){try{var t=localStorage.getItem("wsa-next-theme");var r=t;if(!t||t==="system"){r=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=r}catch(e){document.documentElement.dataset.theme="dark"}})();`,
           }}
         />
       </head>

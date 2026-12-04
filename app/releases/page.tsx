@@ -48,7 +48,7 @@ export default function ReleasesPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 animate-fade-in text-center">
             <h2 className="text-2xl md:text-3xl font-bold text-text-primary">Frequently Asked Questions</h2>
-            <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">Common questions about WSA Installer</p>
+            <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">Common questions about WSA Next</p>
           </div>
 
           <div className="max-w-3xl mx-auto space-y-3">

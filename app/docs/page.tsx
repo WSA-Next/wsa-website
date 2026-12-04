@@ -17,7 +17,7 @@ export default function DocsPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 animate-fade-in text-center">
             <h1 className="text-2xl md:text-3xl font-bold text-text-primary">Documentation</h1>
-            <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">Everything you need to get the most out of WSA Installer</p>
+            <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">Everything you need to get the most out of WSA Next</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">
             {CONTENT.documentation.map((doc, i) => {
@@ -46,7 +46,7 @@ export default function DocsPage() {
               <div className="relative aspect-video rounded-xl overflow-hidden border border-border-primary shadow-2xl">
                 <VideoAdPlayer
                   videoUrl={pip.videoUrl}
-                  title="WSA Installer Demo"
+                  title="WSA Next Demo"
                   className="absolute inset-0"
                 />
               </div>
