@@ -1,6 +1,6 @@
 {
-  "name": "WSA Installer",
-  "short_name": "WSA Installer",
+  "name": "WSA Next",
+  "short_name": "WSA Next",
   "description": "Windows Subsystem for Android — One-Click Install with Google Play Store",
   "start_url": "/",
   "display": "standalone",
