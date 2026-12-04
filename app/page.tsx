@@ -41,7 +41,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-[4fr_8fr] gap-8 items-center">
             <div className="text-center lg:text-left animate-slide-in-left">
               <h1 className="text-xl md:text-2xl lg:text-3xl font-bold text-text-primary leading-tight flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                WSA <span className="text-accent-primary">Installer</span>
+                WSA <span className="text-accent-primary">Next</span>
                 <span className="inline-flex items-center rounded-full font-mono tracking-wider bg-accent-primary/10 text-accent-primary border border-accent-primary/20 text-[10px] font-bold px-2 py-0.5 align-middle shrink-0">
                   v{SITE.version}
                 </span>
@@ -88,7 +88,7 @@ export default function HomePage() {
                 <div className="relative aspect-video">
                   <VideoAdPlayer
                     videoUrl={pip.videoUrl}
-                    title="WSA Installer Demo"
+                    title="WSA Next Demo"
                     className="absolute inset-0"
                   />
                 </div>
@@ -158,13 +158,13 @@ export default function HomePage() {
       <section className="py-10 md:py-14">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <h2 className="text-2xl md:text-3xl font-bold text-text-primary mb-6">Why Choose WSA Installer?</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-text-primary mb-6">Why Choose WSA Next?</h2>
             <div className="space-y-4 text-text-secondary">
               <p className="text-lg leading-relaxed">
-                Installing Windows Subsystem for Android manually can be tedious and error-prone. WSA Installer gives you a one-click solution that handles everything from system checks to Play Store patching, with a clean graphical interface that puts you in control.
+                Installing Windows Subsystem for Android manually can be tedious and error-prone. WSA Next gives you a one-click solution that handles everything from system checks to Play Store patching, with a clean graphical interface that puts you in control.
               </p>
               <p className="text-lg leading-relaxed">
-                Built with performance and reliability in mind, WSA Installer automates the entire process with parallel chunked downloads, intelligent system configuration, and a zero-trust security architecture. Your data stays on your machine, and you stay in control.
+                Built with performance and reliability in mind, WSA Next automates the entire process with parallel chunked downloads, intelligent system configuration, and a zero-trust security architecture. Your data stays on your machine, and you stay in control.
               </p>
               <p className="text-lg leading-relaxed">
                 See it in action in our <Link href="/gallery" className="text-accent-primary hover:underline">screenshots gallery</Link>, explore the <Link href="/features" className="text-accent-primary hover:underline">full feature set</Link>, or <Link href="/downloads" className="text-accent-primary hover:underline">download now</Link> to get started.
@@ -185,7 +185,7 @@ export default function HomePage() {
                 Ready to install <span className="text-accent-primary">WSA</span>?
               </h2>
               <p className="text-lg text-text-secondary max-w-2xl mx-auto mb-8">
-                Download WSA Installer today and get Android apps running on Windows in one click.
+                Download WSA Next today and get Android apps running on Windows in one click.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
