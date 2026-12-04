@@ -31,7 +31,7 @@ export default function BlogPostPage({ params }: { params: Promise<{ slug: strin
     },
     publisher: {
       "@type": "Organization",
-      name: "WSA Installer",
+      name: "WSA Next",
       logo: {
         "@type": "ImageObject",
         url: "https://wsa-installer-website.vercel.app/images/logo-64.png",
