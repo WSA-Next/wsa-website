@@ -208,15 +208,15 @@ export default function HomePage() {
               <div className="mt-10 flex flex-wrap gap-6 justify-center text-sm text-text-muted">
                 <span className="flex items-center gap-2">
                   <svg className="w-4 h-4 text-status-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                  Free for personal use
+                  Community use permitted under license
                 </span>
                 <span className="flex items-center gap-2">
                   <svg className="w-4 h-4 text-status-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                  Open source
+                  Source available
                 </span>
                 <span className="flex items-center gap-2">
                   <svg className="w-4 h-4 text-status-success" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
-                  MIT License
+                  License terms apply
                 </span>
               </div>
             </div>
