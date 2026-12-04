@@ -127,7 +127,7 @@
     { "name": "PySide6", "version": "Latest", "role": "Qt6 bindings for Play Store patcher" }
   ],
   "faq": [
-    { "q": "What is WSA Next?", "a": "WSA Next is a professional open-source tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10/11. It handles system checks, downloads, extraction, patching, and configuration — all in one click." },
+    { "q": "What is WSA Next?", "a": "WSA Next is a professional source-available tool that automates installing Windows Subsystem for Android (WSA) with Google Play Store on Windows 10/11. It handles system checks, downloads, extraction, patching, and configuration — all in one click." },
     { "q": "Is WSA Next free?", "a": "Yes, WSA Next is available under the WSA Next source-available / community-extension license. Review LICENSE.md for the permissions and restrictions that apply." },
     { "q": "What are the system requirements?", "a": "Windows 10 (build 19041+) or Windows 11, 8 GB RAM (16 GB recommended), 10 GB free disk space (SSD with 20 GB recommended), Intel VT-x or AMD-V virtualization enabled in BIOS, and Administrator privileges. The installer checks all these automatically." },
     { "q": "Does it work on Windows 10?", "a": "Yes! WSA Next fully supports Windows 10 (build 19041+). It includes the WSAPatch fix that binary patches WsaClient.exe for compatibility, fixing the crash that occurs on Windows 10 systems." },
