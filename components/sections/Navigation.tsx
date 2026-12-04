@@ -8,7 +8,7 @@ import Link from "next/link";
 function ThemeToggle() {
   const [dark, setDark] = useState(() => {
     if (typeof window !== "undefined") {
-      const stored = localStorage.getItem("wsa-installer-theme");
+      const stored = localStorage.getItem("wsa-next-theme");
       if (stored) return stored === "dark";
       return window.matchMedia("(prefers-color-scheme: dark)").matches;
     }
@@ -19,7 +19,7 @@ function ThemeToggle() {
     const next = !dark;
     setDark(next);
     document.documentElement.dataset.theme = next ? "dark" : "light";
-    localStorage.setItem("wsa-installer-theme", next ? "dark" : "light");
+    localStorage.setItem("wsa-next-theme", next ? "dark" : "light");
   };
 
   return (
@@ -61,7 +61,7 @@ export default function Navigation() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="relative">
               <div className="absolute inset-0 bg-accent-primary/20 blur-xl rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-              <img src="/images/logo-64.png" alt="WSA Installer" width={36} height={36} className="relative drop-shadow-lg rounded-lg" />
+              <img src="/images/logo-64.png" alt="WSA Next" width={36} height={36} className="relative drop-shadow-lg rounded-lg" />
             </div>
             <div>
               <span className="text-xl font-semibold tracking-tight text-text-primary">
