@@ -22,7 +22,7 @@ export default function BlogPage() {
           <div className="mb-8 animate-fade-in text-center">
             <h1 className="text-2xl md:text-3xl font-bold text-text-primary">Blog</h1>
             <p className="mt-3 text-base text-text-secondary max-w-2xl mx-auto">
-              Guides, deep-dives &amp; tutorials for WSA and WSA Installer — from architecture to troubleshooting.
+              Guides, deep-dives &amp; tutorials for WSA and WSA Next — from architecture to troubleshooting.
             </p>
           </div>
 
