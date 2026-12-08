@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Outfit, JetBrains_Mono } from "next/font/google";
 import { SITE, SEO, MONETIZATION } from "@/lib/config";
-import { softwareSchema } from "@/lib/seo";
+import { softwareSchema, websiteSchema } from "@/lib/seo";
 import Navigation from "@/components/sections/Navigation";
 import { ConfigProvider } from "@/hooks/useRuntimeConfig";
 import { ThemeProvider } from "@/hooks/useTheme";
@@ -67,6 +67,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
         <script
           dangerouslySetInnerHTML={{
