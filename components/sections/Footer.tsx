@@ -17,7 +17,7 @@ export default function Footer() {
             <Link className="inline-flex items-center gap-3 mb-3" href="/">
               <img src="/images/logo-64.png" alt="WSA Next" width={32} height={32} className="drop-shadow-lg rounded-lg" />
               <span className="text-xl font-semibold text-text-primary">
-                WSA <span className="font-bold text-accent-primary">Installer</span>
+                WSA <span className="font-bold text-accent-primary">Next</span>
               </span>
             </Link>
             <p className="text-sm text-text-secondary mb-4">
