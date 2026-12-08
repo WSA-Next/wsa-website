@@ -65,7 +65,7 @@ export default function Navigation() {
             </div>
             <div>
               <span className="text-xl font-semibold tracking-tight text-text-primary">
-                WSA <span className="font-bold text-accent-primary">Installer</span>
+                WSA <span className="font-bold text-accent-primary">Next</span>
               </span>
               <p className="text-[10px] font-mono text-text-muted tracking-wider uppercase">One-Click Install</p>
             </div>
