@@ -58,3 +58,12 @@ export const softwareSchema = {
     url: SITE.youtubeUrl,
   },
 };
+
+export const websiteSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: SITE.name,
+  alternateName: ["WSANext", "wsa-next", "WSA Installer"],
+  url: SEO.siteUrl,
+  description: SEO.defaultDescription,
+};
