@@ -20,7 +20,7 @@
     ],
     "badges": ["Windows 10/11", "Source-Available", "One-Click Setup"],
     "siteUrl": "https://wsa-installer-website.vercel.app",
-    "githubUrl": "https://github.com/WSA-Next/wsa-website",
+    "githubUrl": "https://github.com/WSA-Next/wsa-next",
     "youtubeUrl": "https://www.youtube.com/@AT_Tech_Zone",
     "buymeacoffeeUrl": "https://buymeacoffee.com/mrcyberdev",
     "wsaBuildsUrl": "https://github.com/MustardChef/WSABuilds",
@@ -164,7 +164,7 @@
     "problemKeywords": ["WSA not working", "WSA crashing after launch", "Play Store not working WSA", "WSA apps closing immediately", "WSA stuck on loading screen", "WSA won't start", "WsaClient.exe crash", "WSA unable to start", "WSA apps freeze on logo screen", "WSA apps close without error", "WSA not working after Windows update", "WSA apps crash after few seconds", "Play Store crashes when installing apps", "WSA not working on Windows 10", "WSA not working on Windows 11 24H2", "WSA stack buffer overrun error", "WSA ARM translation layer not working", "WSA libhoudini crashing", "WSA apps not working after Windows update KB5072033", "WSA Play Protect uncertified", "WSA apps lagging or running slow", "WSA graphics not working no GPU", "WSA unable to connect ADB", "WSA can't install apps from Play Store", "WSA no display but sound works"],
     "solutionKeywords": ["how to fix WSA not working", "how to fix WSA crashing", "fix Play Store not working on WSA", "WSA repair reset", "WSA reinstall fix apps crashing", "fix WSA after Windows update", "WSA enable virtualization fix", "how to fix WSA apps closing", "WSA terminate and repair", "fix WsaClient.exe error", "WSA disable antivirus fix", "WSA safe mode install workaround", "fix WSA stack buffer overrun", "how to fix WSA lag", "WSA change date fix apps crashing", "WSA uninstall Windows update fix", "WSA install NoGApps then GApps workaround", "WSA clear cache fix crash", "how to reset Windows Subsystem for Android", "WSA fix for Windows 10", "WSA continuous mode fix apps close", "WSA WSAPatch fix crash", "WSA libhoudini KernelSU module fix"],
 
-    "installKeywords": ["how to install WSA on Windows 10", "how to install WSA on Windows 11", "install Google Play Store on WSA", "WSA with Google Play Store install", "download WSA installer", "WSA Magisk install guide", "WSA KernelSU install", "WSA MindTheGapps install", "install WSA without Microsoft Store", "WSA sideload APK files", "WSA ADB install apps", "WSA developer mode enable", "WSA offline install manual", "install WSA on Windows 11 2026", "WSA Windows 10 Play Store install", "WSA GApps install guide", "enable virtualization for WSA", "WSA Hyper-V VMP enable", "WSA download Windows 10", "install Android apps on Windows 11", "WSA run.bat install method", "WSA PowerShell install", "WSA continuous mode setting", "WSA bundle install guide", "WSA Windows Subsystem for Android setup", "WSA requirements Windows 11"]
+    "installKeywords": ["how to install WSA on Windows 10", "how to install WSA on Windows 11", "install Google Play Store on WSA", "WSA with Google Play Store install", "download WSA Next", "WSA Magisk install guide", "WSA KernelSU install", "WSA MindTheGapps install", "install WSA without Microsoft Store", "WSA sideload APK files", "WSA ADB install apps", "WSA developer mode enable", "WSA offline install manual", "install WSA on Windows 11 2026", "WSA Windows 10 Play Store install", "WSA GApps install guide", "enable virtualization for WSA", "WSA Hyper-V VMP enable", "WSA download Windows 10", "install Android apps on Windows 11", "WSA run.bat install method", "WSA PowerShell install", "WSA continuous mode setting", "WSA bundle install guide", "WSA Windows Subsystem for Android setup", "WSA requirements Windows 11"]
   },
   "monetization": {
     "provider": "adsense",
@@ -265,6 +265,6 @@
   },
   "social": [
     { "name": "YouTube", "url": "https://www.youtube.com/@AT_Tech_Zone" },
-    { "name": "GitHub", "url": "https://github.com/WSA-Next/wsa-website" }
+    { "name": "GitHub", "url": "https://github.com/WSA-Next/wsa-next" }
   ]
 }
